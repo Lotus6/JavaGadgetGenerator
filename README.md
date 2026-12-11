@@ -1,7 +1,7 @@
 # JavaGadgetGenerator
 * JavaGadgetGenerator 工具，支持 ysoserial，Hessian，字节码，Expr/SSTI，Shiro，JDBC 等 Gadget 生成，封装，混淆，出网延迟探测，内存马注入等...
 * (如果对您有帮助，感觉不错的话，请您给个大大的 ⭐️❗️)
-<img width="936" height="688" alt="image" src="https://github.com/user-attachments/assets/4a0647bc-53c9-470b-a180-a2accd475949" />
+<img width="936" height="688" alt="image" src="https://github.com/user-attachments/assets/9203b1ed-2feb-40a9-962d-039e0df83966" />
 
 
 
@@ -17,6 +17,8 @@
 | Fastjson1                 | √   |
 | Fastjson2                 | √   |
 | SpringAOP（jdk17）          | √   |
+| Spring4Jackson3          | √   |
+| Jdk17Cb183Hutool5Chain          | √   |
 | TongWebEcj7042            | √   |
 | TongWebEcj7049            | √   |
 | Fileupload1               | √   |
